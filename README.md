@@ -1,2 +1,3 @@
-# 02-responsive-page
-Making a Page Responsive
+# Making a Page Responsive
+To get started, create a new Codespace from this repo.
+
